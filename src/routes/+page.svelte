@@ -89,9 +89,9 @@
           <tr>
             <td class="c-title">
               {#if result.url}
-                <a href={result.url} target="_blank" rel="noopener external"
-                  ><strong>{result.course_name}</strong></a
-                >
+                <a href={result.url} target="_blank" rel="noopener external">
+                  <strong>{result.course_name}</strong>
+                </a>
               {:else}
                 <strong>{result.course_name}</strong>
               {/if}
