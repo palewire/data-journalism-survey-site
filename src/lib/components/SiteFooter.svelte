@@ -9,8 +9,10 @@
   <a
     href="https://github.com/palewire/data-journalism-survey-site"
     rel="noopener external"
-    target="_blank">GitHub</a
-  >.
+    target="_blank"
+  >
+    GitHub
+  </a>.
 </footer>
 
 <style>
