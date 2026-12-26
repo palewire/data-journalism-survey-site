@@ -3,32 +3,32 @@
 
 version: 2
 updates:
-  - package-ecosystem: "npm"
-    directory: "/"
+  - package-ecosystem: 'npm'
+    directory: '/'
     schedule:
-      interval: "monthly"
-      time: "06:00"
-      timezone: "Etc/UTC"
+      interval: 'monthly'
+      time: '06:00'
+      timezone: 'Etc/UTC'
     # Wait a week before taking a new release. Security fixes do not wait.
     cooldown:
       default-days: 7
     # Major updates are left out, so each gets its own pull request.
     groups:
       npm-dependencies:
-        patterns: ["*"]
-        update-types: ["minor", "patch"]
+        patterns: ['*']
+        update-types: ['minor', 'patch']
 
-  - package-ecosystem: "github-actions"
-    directory: "/"
+  - package-ecosystem: 'github-actions'
+    directory: '/'
     schedule:
-      interval: "monthly"
-      time: "06:00"
-      timezone: "Etc/UTC"
+      interval: 'monthly'
+      time: '06:00'
+      timezone: 'Etc/UTC'
     # Wait a week before taking a new release. Security fixes do not wait.
     cooldown:
       default-days: 7
     # Major updates are left out, so each gets its own pull request.
     groups:
       github-actions:
-        patterns: ["*"]
-        update-types: ["minor", "patch"]
+        patterns: ['*']
+        update-types: ['minor', 'patch']
