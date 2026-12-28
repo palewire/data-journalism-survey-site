@@ -5,7 +5,8 @@
 <footer>
   Created by <a href="https://palewi.re/">Ben Welsh</a>. This is the public half of a public/private
   pair — the verification pipeline that builds this bibliography lives in a private repository.
-  <a href="{base}/data/courses.json">Download the full dataset as JSON</a>. Open source on
+  <a rel="external" href="{base}/data/courses.json">Download the full dataset as JSON</a>. Open
+  source on
   <a
     href="https://github.com/palewire/data-journalism-survey-site"
     rel="noopener external"
